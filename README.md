@@ -37,7 +37,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pandas,numpy,matplotlib,sklearn,excel" />
+  <img src="https://skillicons.dev/icons?i=python,pandas,numpy,matplotlib,sklearn,streamlit,sql,excel" />
 </p>
 
 ---
@@ -45,8 +45,8 @@
 ## 📈 GitHub Stats (Live)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true" height="150"/>
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=aastha-byte&show_icons=true&theme=radical&hide_border=true" height="150"/>
+  <img src="https://streak-stats.demolab.com?user=aastha-byte&theme=radical&hide_border=true" height="150"/>
 </p>
 
 ---
@@ -56,7 +56,8 @@
 ✨ Coming Soon...
 - 📊 Data Analysis Projects  
 - 🤖 Machine Learning Models  
-- 📈 Visualization Dashboards  
+- 📈 Visualization Dashboards
+- 📑 prerquisites & resources
 
 ---
 
@@ -71,7 +72,7 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_LINK">
+  <a href="https://www.linkedin.com/in/aastha-anand-7138b4368/">
     <img src="https://img.shields.io/badge/LinkedIn-Aastha%20Anand-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
@@ -81,7 +82,7 @@
 ## 👀 Profile Views Counter
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=ff69b4&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=aastha-byte&label=Profile%20Views&color=ff69b4&style=flat" />
 </p>
 
 ---
